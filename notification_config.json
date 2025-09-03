@@ -1,0 +1,41 @@
+{
+  "admin_group_id": -4863989948,
+  "notifications": {
+    "enabled": true,
+    "types": {
+      "new_order": true,
+      "payment_pending": true,
+      "payment_validated": true,
+      "delivery_confirmed": true,
+      "delivery_issue": true,
+      "payment_expired": true,
+      "stock_low": true,
+      "stock_alerts": true,
+      "daily_summary": true
+    },
+    "stock_alerts": {
+      "enabled": true,
+      "threshold": 100,
+      "check_interval": 3600
+    },
+    "daily_summary": {
+      "enabled": true,
+      "send_time": "20:00",
+      "timezone": "Europe/Paris"
+    },
+    "formatting": {
+      "include_username": true,
+      "include_user_id": true,
+      "include_track_id": true,
+      "include_timestamp": true,
+      "include_amount": true,
+      "include_quantity": true,
+      "include_product": true
+    }
+  },
+  "templates": {
+    "new_order": "🆕 **NOUVELLE COMMANDE**\n👤 Utilisateur: @{username}\n🆔 ID: `{user_id}`\n📦 Produit: {product}\n🔢 Quantité: {quantity}\n💰 Montant: {amount}€\n⏰ Heure: {timestamp}",
+    "payment_pending": "⏳ **PAIEMENT EN ATTENTE**\n👤 Utilisateur: @{username}\n🆔 ID: `{user_id}`\n📦 Produit: {product}\n🔢 Quantité: {quantity}\n💰 Montant: {amount}€\n🆔 Track ID: `{track_id}`\n🔗 Lien: {payment_url}\n⏰ Heure: {timestamp}",
+    "delivery_confirmed": "✅ **LIVRAISON CONFIRMÉE**\n👤 Utilisateur: @{username}\n🆔 ID: `{user_id}`\n📦 Produit: {product}\n🔢 Quantité: {quantity}\n💰 Montant: {amount}€\n🆔 Track ID: `{track_id}`\n📁 Fichiers livrés: 2\n🗂️ Stock mis à jour\n⏰ Heure: {timestamp}"
+  }
+}

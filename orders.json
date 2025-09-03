@@ -1,0 +1,571 @@
+[
+  {
+    "chat_id": 7433846654,
+    "product": "sfr",
+    "quantity": 17,
+    "amount_eur": 2.55,
+    "track_id": "134084175",
+    "filename": "sfr_17fiches_completes_1756551267.txt",
+    "timestamp": 1756551267,
+    "filters": {
+      "bic": "AGRIFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "free",
+    "quantity": 10,
+    "amount_eur": 0.5,
+    "track_id": "180427571",
+    "filename": "free_10fiches_completes_1756554296.txt",
+    "timestamp": 1756554296,
+    "filters": {}
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "free",
+    "quantity": 100,
+    "amount_eur": 10.0,
+    "track_id": "187945149",
+    "filename": "free_100fiches_completes_1756584867.txt",
+    "timestamp": 1756584867,
+    "filters": {
+      "age": "56-70"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "free",
+    "quantity": 20,
+    "amount_eur": 2.0,
+    "track_id": "168260889",
+    "filename": "free_20fiches_completes_1756584937.txt",
+    "timestamp": 1756584937,
+    "filters": {
+      "bic": "AGRIFRPP",
+      "cp": "76",
+      "age": "56-70"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "free",
+    "quantity": 100,
+    "amount_eur": 10.0,
+    "track_id": "167198307",
+    "filename": "free_100fiches_completes_1756585514.txt",
+    "timestamp": 1756585514,
+    "filters": {
+      "bic": "AGRIFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 5,
+    "amount_eur": 2.5,
+    "track_id": "193146191",
+    "filename": "bouygues_5fiches_completes_1756592696.txt",
+    "timestamp": 1756592697,
+    "filters": {
+      "age": "71+"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "free",
+    "quantity": 3,
+    "amount_eur": 0.30000000000000004,
+    "track_id": "142385139",
+    "filename": "free_3fiches_completes_1756627842.txt",
+    "timestamp": 1756627842,
+    "filters": {
+      "bic": "BOUSFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "sfr",
+    "quantity": 2,
+    "amount_eur": 0.3,
+    "track_id": "133114366",
+    "filename": "sfr_2fiches_completes_1756629200.txt",
+    "timestamp": 1756629200,
+    "filters": {
+      "bic": "BOUSFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "sfr",
+    "quantity": 10,
+    "amount_eur": 1.5,
+    "track_id": "135196762",
+    "filename": "sfr_10fiches_completes_1756629227.txt",
+    "timestamp": 1756629228,
+    "filters": {
+      "bic": "AGRIFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 2,
+    "amount_eur": 1.0,
+    "track_id": "104402488",
+    "filename": "bouygues_2fiches_completes_1756629965.txt",
+    "timestamp": 1756629965,
+    "filters": {
+      "bic": "BOUSFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "free",
+    "quantity": 152,
+    "amount_eur": 15.200000000000001,
+    "track_id": "169142944",
+    "filename": "free_152fiches_completes_1756630332.txt",
+    "timestamp": 1756630332,
+    "filters": {
+      "bic": "SOGEFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "free",
+    "quantity": 2121,
+    "amount_eur": 212.10000000000002,
+    "track_id": "196762427",
+    "filename": "free_2121fiches_completes_1756630406.txt",
+    "timestamp": 1756630407,
+    "filters": {
+      "bic": "AGRIFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "sfr",
+    "quantity": 12,
+    "amount_eur": 1.7999999999999998,
+    "track_id": "116177569",
+    "filename": "sfr_12fiches_completes_1756630505.txt",
+    "timestamp": 1756630506,
+    "filters": {
+      "bic": "BFBKFRP1"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "free",
+    "quantity": 310,
+    "amount_eur": 31.0,
+    "track_id": "134700721",
+    "filename": "free_310fiches_completes_1756632640.txt",
+    "timestamp": 1756632641,
+    "filters": {
+      "age": "56-70"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "free",
+    "quantity": 450,
+    "amount_eur": 45.0,
+    "track_id": "117839926",
+    "filename": "free_450fiches_completes_1756632867.txt",
+    "timestamp": 1756632867,
+    "filters": {
+      "age": "56-70"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "sfr",
+    "quantity": 500,
+    "amount_eur": 75.0,
+    "track_id": "142523384",
+    "filename": "sfr_500fiches_completes_1756634816.txt",
+    "timestamp": 1756634817,
+    "filters": {
+      "age": "41-55"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "190090214",
+    "filename": "bouygues_100fiches_completes_1756638583.txt",
+    "timestamp": 1756638583,
+    "filters": {
+      "age": "71+"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 400,
+    "amount_eur": 200.0,
+    "track_id": "125353756",
+    "filename": "bouygues_400fiches_completes_1756638869.txt",
+    "timestamp": 1756638870,
+    "filters": {
+      "age": "56-70"
+    }
+  },
+  {
+    "chat_id": 7032464189,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "183045675",
+    "filename": "bouygues_100fiches_completes_1756639213.txt",
+    "timestamp": 1756639213,
+    "filters": {
+      "bic": "AGRIFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 400,
+    "amount_eur": 200.0,
+    "track_id": "114073411",
+    "filename": "bouygues_400fiches_completes_1756639391.txt",
+    "timestamp": 1756639392,
+    "filters": {
+      "age": "56-70"
+    }
+  },
+  {
+    "chat_id": 7032464189,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "179134781",
+    "filename": "bouygues_100fiches_completes_1756639424.txt",
+    "timestamp": 1756639424,
+    "filters": {
+      "bic": "SOGEFRPP"
+    }
+  },
+  {
+    "chat_id": 7032464189,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "109912592",
+    "filename": "bouygues_100fiches_completes_1756639507.txt",
+    "timestamp": 1756639508,
+    "filters": {
+      "bic": "BNPAFRPP"
+    }
+  },
+  {
+    "chat_id": 7032464189,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "172769312",
+    "filename": "bouygues_100fiches_completes_1756639547.txt",
+    "timestamp": 1756639548,
+    "filters": {
+      "bic": "CRLYFRPP"
+    }
+  },
+  {
+    "chat_id": 7032464189,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "183914947",
+    "filename": "bouygues_100fiches_completes_1756639592.txt",
+    "timestamp": 1756639592,
+    "filters": {
+      "bic": "CMCIFR2A"
+    }
+  },
+  {
+    "chat_id": 7032464189,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "118485841",
+    "filename": "bouygues_100fiches_completes_1756639658.txt",
+    "timestamp": 1756639658,
+    "filters": {
+      "bic": "PSSTFRPP"
+    }
+  },
+  {
+    "chat_id": 7032464189,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "197767642",
+    "filename": "bouygues_100fiches_completes_1756639755.txt",
+    "timestamp": 1756639755,
+    "filters": {
+      "bic": "CMCIFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 400,
+    "amount_eur": 200.0,
+    "track_id": "193205016",
+    "filename": "bouygues_400fiches_completes_1756640223.txt",
+    "timestamp": 1756640224,
+    "filters": {
+      "age": "26-40"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "117908743",
+    "filename": "bouygues_100fiches_completes_1756640637.txt",
+    "timestamp": 1756640637,
+    "filters": {
+      "cp": "76"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 400,
+    "amount_eur": 200.0,
+    "track_id": "178716088",
+    "filename": "bouygues_400fiches_completes_1756641827.txt",
+    "timestamp": 1756641828,
+    "filters": {
+      "age": "1981-1995"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "115905211",
+    "filename": "bouygues_100fiches_completes_1756641944.txt",
+    "timestamp": 1756641945,
+    "filters": {
+      "cp": "76"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "128968372",
+    "filename": "bouygues_100fiches_completes_1756645731.txt",
+    "timestamp": 1756645732,
+    "filters": {
+      "age": "1996-2010"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 9,
+    "amount_eur": 4.5,
+    "track_id": "125416532",
+    "filename": "bouygues_9fiches_completes_1756645797.txt",
+    "timestamp": 1756645797,
+    "filters": {
+      "cp": "76"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 200,
+    "amount_eur": 100.0,
+    "track_id": "164229518",
+    "filename": "bouygues_200fiches_completes_1756645845.txt",
+    "timestamp": 1756645846,
+    "filters": {
+      "bic": "CMCIFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 500,
+    "amount_eur": 250.0,
+    "track_id": "100807496",
+    "filename": "bouygues_500fiches_completes_1756646102.txt",
+    "timestamp": 1756646104,
+    "filters": {
+      "age": "1966-1980"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 1000,
+    "amount_eur": 500.0,
+    "track_id": "157211672",
+    "filename": "bouygues_1000fiches_completes_1756646295.txt",
+    "timestamp": 1756646298,
+    "filters": {
+      "age": "1966-1980"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "127112464",
+    "filename": "bouygues_100fiches_completes_1756647288.txt",
+    "timestamp": 1756647289,
+    "filters": {
+      "bic": "CMCIFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 1000,
+    "amount_eur": 500.0,
+    "track_id": "142971906",
+    "filename": "bouygues_1000fiches_completes_1756648029.txt",
+    "timestamp": 1756648032,
+    "filters": {
+      "age": "1900-1965"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 267,
+    "amount_eur": 133.5,
+    "track_id": "110422928",
+    "filename": "bouygues_267fiches_completes_1756648152.txt",
+    "timestamp": 1756648152,
+    "filters": {
+      "age": "1966-1980"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 1263,
+    "amount_eur": 631.5,
+    "track_id": "151798388",
+    "filename": "bouygues_1263fiches_completes_1756648254.txt",
+    "timestamp": 1756648256,
+    "filters": {
+      "age": "1981-1995"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 275,
+    "amount_eur": 137.5,
+    "track_id": "166630194",
+    "filename": "bouygues_275fiches_completes_1756648326.txt",
+    "timestamp": 1756648327,
+    "filters": {
+      "age": "1996-2010"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 9,
+    "amount_eur": 4.5,
+    "track_id": "190295771",
+    "filename": "bouygues_9fiches_completes_1756648385.txt",
+    "timestamp": 1756648386,
+    "filters": {
+      "age": "2011-2024"
+    }
+  },
+  {
+    "chat_id": 7032464189,
+    "product": "bouygues",
+    "quantity": 1000,
+    "amount_eur": 250.0,
+    "track_id": "171465704",
+    "filename": "bouygues_1000fiches_completes_1756648550.txt",
+    "timestamp": 1756648551,
+    "filters": {
+      "bic": "CMCIFRPP"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 10,
+    "amount_eur": 5.0,
+    "track_id": "141004915",
+    "filename": "bouygues_10fiches_completes_1756665824.txt",
+    "timestamp": 1756665824,
+    "filters": {
+      "bic": "AGRIFRPP",
+      "cp": "13"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 100,
+    "amount_eur": 50.0,
+    "track_id": "168506017",
+    "filename": "bouygues_100fiches_completes_1756666197.txt",
+    "timestamp": 1756666198,
+    "filters": {
+      "cp": "92"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 13,
+    "amount_eur": 6.5,
+    "track_id": "189397180",
+    "filename": "bouygues_13fiches_completes_1756666281.txt",
+    "timestamp": 1756666281,
+    "filters": {
+      "bic": "AGRIFRPP",
+      "cp": "92",
+      "age": "1900-1965"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 15,
+    "amount_eur": 7.5,
+    "track_id": "109802531",
+    "filename": "bouygues_15fiches_completes_1756666417.txt",
+    "timestamp": 1756666417,
+    "filters": {
+      "cp": "77",
+      "age": "1900-1965"
+    }
+  },
+  {
+    "chat_id": 7433846654,
+    "product": "bouygues",
+    "quantity": 4,
+    "amount_eur": 2.0,
+    "track_id": "116704306",
+    "filename": "bouygues_4fiches_completes_1756666485.txt",
+    "timestamp": 1756666486,
+    "filters": {
+      "bic": "BOUSFRPP",
+      "cp": "13"
+    }
+  }
+]

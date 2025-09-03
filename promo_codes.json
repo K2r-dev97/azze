@@ -1,0 +1,156 @@
+{
+  "UE1AELKJ": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756389142,
+    "used_by": []
+  },
+  "Q54BEIDY": {
+    "discount": 10,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756389345,
+    "used_by": []
+  },
+  "W1040H84": {
+    "discount": 10,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756390364,
+    "used_by": []
+  },
+  "FE9MT68J": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756417108,
+    "used_by": []
+  },
+  "17OR7EUA": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756457613,
+    "used_by": []
+  },
+  "8DNLVM00": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756460297,
+    "used_by": [],
+    "allowed_user_id": 7433846654
+  },
+  "JCYT9OQG": {
+    "discount": 20,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756461201,
+    "used_by": [],
+    "allowed_user_id": 7433846654
+  },
+  "0SG8DRBP": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756489104,
+    "used_by": [],
+    "target_user_id": 123456789,
+    "is_personal": true
+  },
+  "OK3Z4ORW": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756489395,
+    "used_by": [],
+    "target_user_id": 123456789,
+    "is_personal": true
+  },
+  "WXTNC8KV": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756489992,
+    "used_by": [],
+    "target_user_id": 123456789,
+    "is_personal": true
+  },
+  "BK07OZ3J": {
+    "discount": 40,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756490126,
+    "used_by": [],
+    "target_user_id": null,
+    "is_personal": false
+  },
+  "ZANFDX7O": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756490713,
+    "used_by": [],
+    "target_user_id": 123456789,
+    "is_personal": true
+  },
+  "ZO7AJGQX": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756494614,
+    "used_by": [],
+    "target_user_id": null,
+    "is_personal": false
+  },
+  "7NG9IIM9": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756494635,
+    "used_by": [],
+    "target_user_id": 7032464189,
+    "is_personal": true
+  },
+  "5YXPTXX7": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756548471,
+    "used_by": [],
+    "target_user_id": 7433846654,
+    "is_personal": true
+  },
+  "S9E4OF79": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 0,
+    "created_at": 1756551429,
+    "used_by": [],
+    "target_user_id": 7433846654,
+    "is_personal": true
+  },
+  "JZ1I2U0E": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 1,
+    "created_at": 1756554171,
+    "used_by": [
+      7433846654
+    ],
+    "target_user_id": 7433846654,
+    "is_personal": true
+  },
+  "YNGFTRXT": {
+    "discount": 50,
+    "max_uses": 1,
+    "used_count": 1,
+    "created_at": 1756648473,
+    "used_by": [
+      7032464189
+    ],
+    "target_user_id": 7032464189,
+    "is_personal": true
+  }
+}
